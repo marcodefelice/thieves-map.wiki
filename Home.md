@@ -10,6 +10,7 @@ Thieves Map (also known as Punto Sicuro) is a free, open-source community map fo
 - [[Responsible community reporting]]
 - [[Privacy and data]]
 - [[Deployment and contributing]]
+- [[Moderator and administrator publishing]]
 
 ## Project links
 
