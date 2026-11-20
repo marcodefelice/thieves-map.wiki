@@ -29,7 +29,7 @@ The application currently accepts HTTPS URLs from:
 - carabinieri.it and its subdomains;
 - poliziadistato.it and its subdomains;
 - istat.it and its subdomains;
-- municipal domains matching comune.<name>.it, with or without www.
+- municipal domains of the form comune dot name dot it (for example, comune.padova.it), with or without www.
 
 A valid HTTPS article from a newspaper or another unlisted host is still rejected for an official historical event. The link was entered, but its host does not meet this publication type's official-source requirement. Use an accepted public-authority source, or select a publication type that matches the content and its date.
 
